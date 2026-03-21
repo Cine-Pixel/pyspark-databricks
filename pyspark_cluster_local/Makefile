@@ -7,7 +7,7 @@ down: docker-compose.yml
 up-build: docker-compose.yml
 	docker compose up -d --build
 
-down-clean: docker-compose.yml
+down-v: docker-compose.yml
 	docker compose down -v
 
 push-hdfs:
