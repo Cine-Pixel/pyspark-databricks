@@ -1,4 +1,36 @@
+# base
 venv/
 .vscode/
 .ipynb_checkpoints/
 *.csv
+
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variable files (sensitive data)
+*.tfvars
+*.tfvars.json
+
+# Override files (local use)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform lock file
+.terraform.lock.hcl
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Plan files (if using custom naming)
+*tfplan*   
